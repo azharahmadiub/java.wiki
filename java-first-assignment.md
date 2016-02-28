@@ -1,3 +1,9 @@
+#*AZHAR AHMAD*#
+
+#*ROLLNO.17*#
+
+
+
 #Q.No 1: What is getter and setter?#
 The public setX() and getX() methods are the
 access point of the instance variable of the
