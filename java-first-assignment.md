@@ -15,10 +15,15 @@ be used by the objects. All class objects should
 have the basic class properties. Classes are
 categories, and objects are items within each
 category. parts of a classes
+
 modifier
+
 *class name *
+
 keywords
+
 class body
+
 curly brackets{}
 
 #Q.No 3: Difference between local and class variables?#
