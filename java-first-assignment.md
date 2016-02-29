@@ -20,7 +20,7 @@ include the data types and methods that may
 be used by the objects. All class objects should
 have the basic class properties. Classes are
 categories, and objects are items within each
-category. parts of a classes
+category.The parts of a classes will be as under:
 
 modifier
 
@@ -28,7 +28,7 @@ modifier
 
 keywords
 
-class body
+class body within
 
 curly brackets{}
 
@@ -46,28 +46,28 @@ java has a numbers of access modifiers to set
 access levels for classes, variables, methods
 and constructor.
 
-The four access levels are:
+*The four access levels are:*
 
 1. visible to the package (default)
 2. visible to the class only (private)
 3. visible to the word (public)
 
-1.Default Access Modifier
+**1.Default Access Modifier**
 default access modifier means we do not
 explicitly declares an access modifier for a
 class, field, methods, etc.
 
-2.Private Access Modifier
+**2.Private Access Modifier**
 methods, variables and constructor that are
 declared private can only be accessed within
 the declared class modifier.
 
-3.Public Access Modifier
+**3.Public Access Modifier**
 a class, method, constructor, interface, etc
 declared public can be accessed from any
 other class belonging to the java universe.
 
-4.Protected Access Modifier
+**4.Protected Access Modifier**
 variables, methods and constructors which are
 declared protected in a superclass can be
 accessed only by the subclasses in other
@@ -88,7 +88,7 @@ Rules for the creating java constructor
 name.
 2. constructor must have no explicit return type.
 
-*Types of java constructor*
+**Types of java constructor**
 
 1. default of java constructor
 2. Parameterized constructor
