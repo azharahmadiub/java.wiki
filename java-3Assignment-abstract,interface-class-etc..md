@@ -5,10 +5,15 @@ package javaabstract;
 
 public abstract class Javaabstract {
 
+
     public int v=10;
+
     public Javaabstract(int v){
+
         this.v=v;
+
           System.out.println(v);
+
     }
    public abstract void method();
    public void process()
@@ -79,20 +84,29 @@ interface Try
 }
 
 ## Q#2&3:Importing methods in the Java library and the use of built in library functions.
+
 The Standard Java library consists of a number of packages
 Each package consists of a number of classes (that provide similar functionality)
+
 
 o	The classes are organized into packages according to the functionality of the methods in a class.
 o	In other words: A package contains classes with methods that solve a related problem.
 
+
 •	The standard Java library is named java
 •	A package named xxx inside the standard Java library is named java.xxx
+
 Some commonly used packages:
+
 java.lang: Provides classes that are fundamental to the design of the Java programming language. 
+
 java.util: Contains the collections framework, legacy collection classes, event model, date and time facilities, internationalization, and miscellaneous utility classes (a string tokenizer, a random-number generator, and a bit array). 
+
 Making programs (methods) in Java's standard library more accessible: importing a class:
+
 Rule of usage:
 o	If you want to make a class inside the Java library accessible without using the class path, a Java program must first import the class (with an import clause)
+
 Syntax to import a class from the Java library:
  		 import classPathName ;  
 Examples:
